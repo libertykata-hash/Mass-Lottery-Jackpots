@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Mass Lottery Jackpots</string>
+    <string name="widget_description">Live Powerball and Mega Millions dual LED jackpot billboard that refreshes automatically every 5 minutes.</string>
+    <string name="widget_label">Jackpot Billboard</string>
+    <string name="billboard_content_description">Dual LED jackpot billboard showing Powerball and Mega Millions estimated annuity jackpots. Tap to refresh.</string>
+    <string name="banner_title">MASSLOTTERY.COM</string>
+    <string name="demo_mode_label">Demo Mode</string>
+    <string name="demo_active_label">Demo Active</string>
+    <string name="demo_apply_button">Apply to App &amp; Widget</string>
+    <string name="demo_revert_button">Revert Back</string>
+    <string name="demo_powerball_title">Powerball Spoof ($ USD)</string>
+    <string name="demo_mega_title">Mega Millions Spoof ($ USD)</string>
+    <string name="grant_secure_settings_button">Allow Global Jackpot Sync</string>
+    <string name="grant_secure_settings_dialog_title">WRITE_SECURE_SETTINGS Permission</string>
+    <string name="grant_secure_settings_dialog_body">Grant WRITE_SECURE_SETTINGS to save powerball_jackpot and mega_millions_jackpot in Global Settings on every fetch.</string>
+    <string name="grant_secure_settings_request_action">Request Permission</string>
+    <string name="grant_secure_settings_copy_action">Copy Command</string>
+    <string name="grant_secure_settings_later_action">Not Now</string>
+    <string name="grant_secure_settings_copied">Grant command copied</string>
+    <string name="grant_secure_settings_not_granted">Permission not granted yet</string>
+    <string name="grant_secure_settings_granted">Global jackpot sync enabled</string>
+</resources>

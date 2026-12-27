@@ -1,0 +1,6 @@
+{
+  "name": "Mass Lottery Jackpots",
+  "description": "Live Powerball and Mega Millions dual LED jackpot billboard and 4x2 home screen widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
